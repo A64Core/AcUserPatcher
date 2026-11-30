@@ -7,7 +7,7 @@
   <key>CFBundleExecutable</key>
   <string>AcUserPatcher</string>
   <key>CFBundleIdentifier</key>
-  <string>com.a64core.driver.AcUserPatcher</string>
+  <string>org.a64core.driver.AcUserPatcher</string>
   <key>CFBundleInfoDictionaryVersion</key>
   <string>6.0</string>
   <key>CFBundleName</key>
@@ -23,13 +23,13 @@
     <key>AcUserPatcher</key>
     <dict>
       <key>CFBundleIdentifier</key>
-      <string>com.a64core.driver.AcUserPatcher</string>
+      <string>org.a64core.driver.AcUserPatcher</string>
       <key>IOClass</key>
       <string>AcUserPatcher</string>
       <key>IONameMatch</key>
       <string>a64core,user-patcher</string>
       <key>IOPersonalityPublisher</key>
-      <string>com.a64core.driver.AcUserPatcher</string>
+      <string>org.a64core.driver.AcUserPatcher</string>
       <key>IOProviderClass</key>
       <string>AppleARMIODevice</string>
     </dict>
